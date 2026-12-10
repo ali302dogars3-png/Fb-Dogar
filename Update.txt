@@ -1,5 +1,5 @@
 {
-  "enabled": false,
+  "enabled": true,
   "title": "send you PYMT",
   "number": "03298525712",
   "account": "Easy paisa account",
