@@ -1,1 +1,7 @@
-
+{
+  "enabled": false,
+  "title": "send you PYMT",
+  "number": "03298525712",
+  "account": "Easy paisa account",
+  "whatsapp": "923298525712"
+}
